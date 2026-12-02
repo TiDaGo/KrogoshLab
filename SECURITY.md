@@ -29,7 +29,7 @@ How KrogosLab is built, to help you judge the impact:
 
 Out of scope:
 - builds, modules or themes not published in this repository;
-- problems of third-party services (Twitch, YouTube, Groq, Spotify, OBS, model hosting sites);
+- problems of third-party services (Twitch, YouTube, Groq, Spotify, streaming software, model hosting sites);
 - attacks that already require administrator rights or full control of the PC;
 - the Windows SmartScreen warning: the program is not yet signed with a paid certificate (see the [FAQ](https://github.com/TiDaGo/KrogoshLab/wiki/FAQ)).
 
@@ -62,6 +62,6 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 
 Не входит:
 - сборки, модули и темы, опубликованные не в этом репозитории;
-- проблемы сторонних сервисов (Twitch, YouTube, Groq, Spotify, OBS, сайтов с моделями);
+- проблемы сторонних сервисов (Twitch, YouTube, Groq, Spotify, программ для стрима, сайтов с моделями);
 - атаки, для которых уже нужны права администратора или полный контроль над ПК;
 - предупреждение Windows SmartScreen: программа пока не подписана платным сертификатом (см. [FAQ](https://github.com/TiDaGo/KrogoshLab/wiki/FAQ)).
