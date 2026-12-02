@@ -11,7 +11,7 @@ EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 - The Software is licensed, not sold. All rights not expressly granted remain with the author.
 
 ### 2. No warranty — use at your own risk
-The Software is provided **“AS IS”**, without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, uninterrupted or error-free operation. **You use it at your own risk.** You are responsible for checking how the Software works with your hardware, OBS, games and other programs before using it on a live stream.
+The Software is provided **“AS IS”**, without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, uninterrupted or error-free operation. **You use it at your own risk.** You are responsible for checking how the Software works with your hardware, streaming software, games and other programs before using it on a live stream.
 
 ### 3. Limitation of liability
 To the maximum extent permitted by law, the author is **not liable for any damage or loss** arising from the use of the Software or the inability to use it, including:
@@ -26,7 +26,7 @@ If the law of your country does not allow such limitation, the author's liabilit
 
 ### 4. Third-party services and your content
 - Connections to Twitch, YouTube, Groq, Spotify and other services use **your own** accounts and keys. You must follow their terms and limits; the author does not control these services and is not responsible for them.
-- **Live subtitles:** speech recognition and translation are automatic and may be wrong. With the cloud engine, audio is sent to Groq under its terms. **You are responsible for having the consent of the people whose voices you record, process or show** (guests, Discord participants and others) and for following privacy laws that apply to you.
+- **Live subtitles:** speech recognition and translation are automatic and may be wrong. With the cloud engine, audio is sent to Groq under its terms. **You are responsible for having the consent of the people whose voices you record, process or show** (guests, call participants and others) and for following privacy laws that apply to you.
 - You are responsible for everything you show on your stream with the Software, and for your rights to the images, sounds and other materials you use in it.
 
 ### 5. Privacy
@@ -51,7 +51,7 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 - Программа предоставляется по лицензии, а не продаётся. Все права, не предоставленные явно, остаются у автора.
 
 ### 2. Без гарантий — на ваш страх и риск
-Программа предоставляется **«как есть»**, без каких-либо гарантий, явных или подразумеваемых, — в том числе пригодности для определённой цели, бесперебойной и безошибочной работы. **Вы используете её на свой страх и риск.** Проверить, как Программа работает с вашим оборудованием, OBS, играми и другими программами, до использования на живом стриме — ваша ответственность.
+Программа предоставляется **«как есть»**, без каких-либо гарантий, явных или подразумеваемых, — в том числе пригодности для определённой цели, бесперебойной и безошибочной работы. **Вы используете её на свой страх и риск.** Проверить, как Программа работает с вашим оборудованием, программой для стрима, играми и другими программами, до использования на живом стриме — ваша ответственность.
 
 ### 3. Ограничение ответственности
 В максимальной степени, разрешённой законом, автор **не несёт ответственности ни за какой ущерб или убытки**, возникшие из-за использования Программы или невозможности её использовать, в том числе за:
@@ -66,7 +66,7 @@ RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 
 ### 4. Сторонние сервисы и ваш контент
 - Подключение к Twitch, YouTube, Groq, Spotify и другим сервисам идёт через **ваши собственные** аккаунты и ключи. Соблюдать их правила и лимиты — ваша обязанность; автор эти сервисы не контролирует и за них не отвечает.
-- **Живые субтитры:** распознавание и перевод речи автоматические и могут ошибаться. При облачном движке звук отправляется в Groq на условиях этого сервиса. **Получить согласие людей, чьи голоса вы записываете, обрабатываете или показываете** (гостей, участников Discord и других), и соблюдать законы о персональных данных, которые к вам применимы, — ваша ответственность.
+- **Живые субтитры:** распознавание и перевод речи автоматические и могут ошибаться. При облачном движке звук отправляется в Groq на условиях этого сервиса. **Получить согласие людей, чьи голоса вы записываете, обрабатываете или показываете** (гостей, участников звонков и других), и соблюдать законы о персональных данных, которые к вам применимы, — ваша ответственность.
 - Вы отвечаете за всё, что показываете на стриме с помощью Программы, и за права на изображения, звуки и другие материалы, которые в ней используете.
 
 ### 5. Конфиденциальность
