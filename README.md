@@ -50,21 +50,25 @@ EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
 Since version 1.1.0 the main package contains the editor, all basic widgets and the **Techno** theme. Extra features come as separate packages — choose them in the installer or install and remove them later in *Settings → Modules*:
 - **Now playing (Spotify)** — track name from the Spotify desktop app.
 - **Live subtitles RU ⇄ EN** — speech recognition and translation from your microphone, a guest on a call or any application; cloud or offline engines, the line can be typed live while you speak.
+- **Keyboard & mouse** — shows the keys and mouse buttons you press.
+- **Talking avatar** — a character that talks with your microphone: drawn, your own picture or a 3D VRM model; optional webcam face tracking.
 - **Crimson** theme — dark fantasy backgrounds and templates.
 
 RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
 С версии 1.1.0 основной пакет — это редактор, все базовые виджеты и тема **Techno**. Дополнительные возможности — отдельные пакеты: выберите их в установщике или ставьте и удаляйте позже в «Настройки → Модули»:
 - **Сейчас играет (Spotify)** — название трека из приложения Spotify.
 - **Живые субтитры RU ⇄ EN** — распознавание и перевод речи с микрофона, гостя на звонке или любого приложения; облачные или локальные движки, строка может набираться на лету, пока вы говорите.
+- **Клавиатура и мышь** — показывает нажатые клавиши и кнопки мыши.
+- **Говорящий персонаж** — говорит вместе с вашим микрофоном: рисованный, своя картинка или 3D-модель VRM; по желанию — слежение за лицом по веб-камере.
 - Тема **Crimson** — фоны и шаблоны в стиле тёмного фэнтези.
 
 ## Roadmap / План развития
 
 EN <img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US">
-Coming next: chat text-to-speech, donation alerts, a voice-reactive avatar (PNGTuber), keyboard & mouse display — see **[ROADMAP](https://github.com/TiDaGo/KrogoshLab/wiki/Roadmap)**.
+Coming next: chat text-to-speech, donation alerts — see **[ROADMAP](https://github.com/TiDaGo/KrogoshLab/wiki/Roadmap)**.
 
 RU <img src="https://flagcdn.com/20x15/ru.png" width="20" height="15" alt="RU">
-Дальше в планах: озвучка чата, оповещения о донатах, аватар, реагирующий на голос (PNGTuber), отображение нажатий клавиш — подробнее в **[ROADMAP](https://github.com/TiDaGo/KrogoshLab/wiki/Roadmap)**.
+Дальше в планах: озвучка чата, оповещения о донатах — подробнее в **[ROADMAP](https://github.com/TiDaGo/KrogoshLab/wiki/Roadmap)**.
 
 ## Support / Поддержать
 
